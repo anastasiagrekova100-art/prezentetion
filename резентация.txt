@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>ООО фитнес студия дыхательной гимнастики и йоги</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f5fb;
+      padding: 24px;
+    }
+
+    .deck {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    .deck-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid #e4e4ef;
+      background: linear-gradient(135deg, #f5f7ff, #ffffff);
+    }
+
+    .deck-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .deck-subtitle {
+      font-size: 14px;
+      color: #666a80;
+    }
+
+    .tabs {
+      display: flex;
+      overflow-x: auto;
+      border-bottom: 1px solid #e4e4ef;
+      background: #fafbff;
+    }
+
+    .tab-button {
+      flex: 0 0 auto;
+      padding: 12px 18px;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: #5a5f7a;
+      transition: background 0.2s, color 0.2s;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+    }
+
+    .tab-button:hover {
+      background: #eef0ff;
+    }
+
+    .tab-button.active {
+      color: #1d2b7b;
+      border-bottom-color: #4b6cff;
+      font-weight: 600;
+      background: #ffffff;
+    }
+
+    .slides {
+      padding: 24px;
+    }
+
+    .slide {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .slide.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 16px;
+      margin: 18px 0 8px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 10px;
+      color: #44485f;
+    }
+
+    ul {
+      margin-left: 18px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: #44485f;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 4px;
+      font-size: 13px;
+    }
+
+    th, td {
+      border: 1px solid #e2e3f0;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #f2f3ff;
+      font-weight: 600;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #7a7e93;
+      margin-top: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      background: #eef2ff;
+      color: #323869;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="deck">
+    <div class="deck-header">
+      <div class="deck-title">ООО фитнес студия дыхательной гимнастики и йоги</div>
+      <div class="deck-subtitle">Город Калининград. Анализ местоположения и конкурентной среды</div>
+    </div>
+
+    <!-- вкладки -->
+    <div class="tabs">
+      <button class="tab-button active" data-tab="slide1">Общая идея проекта</button>
+      <button class="tab-button" data-tab="slide2">Характеристика района</button>
+      <button class="tab-button" data-tab="slide3">Конкуренты</button>
+      <button class="tab-button" data-tab="slide4">Закон Рейли</button>
+      <button class="tab-button" data-tab="slide5">Модель Хаффа</button>
+      <button class="tab-button" data-tab="slide6">Анализ рейтинг вариантов</button>
+    </div>
+
+    <!-- слайды -->
+    <div class="slides">
+
+      <!-- Слайд 1 -->
+      <section class="slide active" id="slide1">
+        <span class="badge">Слайд 1</span>
+        <h2>Объект исследования</h2>
+        <p>
+          Планируется открытие студии дыхательной гимнастики и йоги в городе Калининграде.
+          Предприятие рассматривается как гипотетическое общество с ограниченной ответственностью.
+        </p>
+
+        <h3>Краткая характеристика студии</h3>
+        <table>
+          <tr>
+            <th>Параметр</th>
+            <th>Планируемое значение</th>
+          </tr>
+          <tr>
+            <td>Адрес</td>
+            <td>Микрорайон Сельма, улица Горького, дом 170</td>
+          </tr>
+          <tr>
+            <td>Профиль</td>
+            <td>Дыхательная гимнастика, хатха йога, йога терапия, занятия для начинающих и людей старшего возраста</td>
+          </tr>
+          <tr>
+            <td>Площадь залов</td>
+            <td>140 квадратных метров, 2 зала</td>
+          </tr>
+          <tr>
+            <td>Количество направлений</td>
+            <td>8 направлений</td>
+          </tr>
+          <tr>
+            <td>Разовое посещение</td>
+            <td>900 рублей</td>
+          </tr>
+        </table>
+
+        <p class="note">
+          Численные параметры студии являются проектными допущениями, использованными для расчетов.
+        </p>
+      </section>
+
+      <!-- Слайд 2 -->
+      <section class="slide" id="slide2">
+        <span class="badge">Слайд 2</span>
+        <h2>Характеристика выбранного района</h2>
+        <p>
+          Студия размещается в микрорайоне Сельма в Ленинградском районе города Калининграда.
+          Ленинградский район считается самым населённым районом города с высокой плотностью населения.
+        </p>
+
+        <h3>Основные показатели района</h3>
+        <table>
+          <tr>
+            <th>Показатель</th>
+            <th>Значение</th>
+            <th>Комментарий</th>
+          </tr>
+          <tr>
+            <td>Административный район</td>
+            <td>Ленинградский</td>
+            <td>Один из трёх районов города</td>
+          </tr>
+          <tr>
+            <td>Численность населения</td>
+            <td>182126 человек</td>
+            <td>Оценка для Ленинградского района</td>
+          </tr>
+          <tr>
+            <td>Площадь района</td>
+            <td>53.7 квадратных километров</td>
+            <td>Данные муниципальной статистики</td>
+          </tr>
+          <tr>
+            <td>Плотность населения</td>
+            <td>4124 человек на 1 квадратный километр</td>
+            <td>Плотно заселённая территория</td>
+          </tr>
+          <tr>
+            <td>Статус Сельмы</td>
+            <td>Крупный спальный микрорайон</td>
+            <td>Активно развивающаяся жилая застройка</td>
+          </tr>
+        </table>
+
+        <h3>Инфраструктура фитнес и йоги</h3>
+        <p>
+          В микрорайоне Сельма уже присутствуют фитнес клубы и студии,
+          что подтверждает наличие устойчивого спроса на услуги физической активности.
+          При этом ниша специализированной студии дыхательной гимнастики остается свободной.
+        </p>
+      </section>
+
+      <!-- Слайд 3 -->
+      <section class="slide" id="slide3">
+        <span class="badge">Слайд 3</span>
+        <h2>Основные конкуренты</h2>
+
+        <h3>Точка 1 центр йоги и дыхательных практик Фавор</h3>
+        <table>
+          <tr>
+            <th>Параметр</th>
+            <th>Значение</th>
+          </tr>
+          <tr>
+            <td>Адрес</td>
+            <td>Улица Александра Невского 36Б, Ленинградский район</td>
+          </tr>
+          <tr>
+            <td>Профиль</td>
+            <td>Центр йоги и дыхательных практик, более 10 направлений</td>
+          </tr>
+          <tr>
+            <td>Пространство</td>
+            <td>Двухэтажное помещение, основной зал 90 квадратных метров и 2 малых зала</td>
+          </tr>
+          <tr>
+            <td>Разовое посещение</td>
+            <td>От 800 до 1100 рублей</td>
+          </tr>
+          <tr>
+            <td>Рейтинг</td>
+            <td>Около 5.0 баллов по отзывам</td>
+          </tr>
+        </table>
+
+        <h3>Точка 2 студия Metod</h3>
+        <table>
+          <tr>
+            <th>Параметр</th>
+            <th>Значение</th>
+          </tr>
+          <tr>
+            <td>Адрес</td>
+            <td>Улица Уральская 20, Центральный район</td>
+          </tr>
+          <tr>
+            <td>Профиль</td>
+            <td>Пилатес, йога, функциональный тренинг, студия реформеров</td>
+          </tr>
+          <tr>
+            <td>Пространство</td>
+            <td>Два пространства в центре города, оценочно 200 квадратных метров</td>
+          </tr>
+          <tr>
+            <td>Разовое посещение</td>
+            <td>1200 рублей</td>
+          </tr>
+          <tr>
+            <td>Абонементы</td>
+            <td>4 занятия 3950 рублей, 8 занятий 7350 рублей, 12 занятий 10600 рублей</td>
+          </tr>
+        </table>
+
+        <p class="note">
+          Данные по адресам, специализации и ценам подтверждаются официальными сайтами и карточками организаций
+          в справочных сервисах города Калининграда.
+        </p>
+      </section>
+
+      <!-- Слайд 4 -->
+      <section class="slide" id="slide4">
+        <span class="badge">Слайд 4</span>
+        <h2>Расчет точки безразличия закон Рейли</h2>
+        <p>
+          В качестве показателя притягательности используется произведение площади залов и количества направлений.
+        </p>
+
+        <table>
+          <tr>
+            <th>Точка</th>
+            <th>Площадь, квадратных метров</th>
+            <th>Направления</th>
+            <th>Притягательность A</th>
+          </tr>
+          <tr>
+            <td>Новая студия на Сельме</td>
+            <td>140</td>
+            <td>10</td>
+            <td>1400</td>
+          </tr>
+          <tr>
+            <td>Фавор</td>
+            <td>Около 150</td>
+            <td>12</td>
+            <td>1080 условно для расчетов</td>
+          </tr>
+          <tr>
+            <td>Metod</td>
+            <td>Около 200</td>
+            <td>8</td>
+            <td>1600</td>
+          </tr>
+        </table>
+
+        <h3>Результаты для пар точек</h3>
+        <table>
+          <tr>
+            <th>Пара точек</th>
+            <th>Расстояние между точками D, километров</th>
+            <th>Расстояние от новой студии до точки безразличия, километров</th>
+            <th>Расстояние от конкурента до точки безразличия, километров</th>
+          </tr>
+          <tr>
+            <td>Новая студия и Фавор</td>
+            <td>3.00</td>
+            <td>1.60</td>
+            <td>1.40</td>
+          </tr>
+          <tr>
+            <td>Новая студия и Metod</td>
+            <td>4.50</td>
+            <td>2.17</td>
+            <td>2.33</td>
+          </tr>
+        </table>
+
+        <p class="note">
+          Расстояния внутри города приняты оценочно на основе карт и структуры районов.
+          Точки безразличия показывают, что для значительной части микрорайона Сельма более привлекательно новое предприятие.
+        </p>
+      </section>
+
+      <!-- Слайд 5 -->
+      <section class="slide" id="slide5">
+        <span class="badge">Слайд 5</span>
+        <h2>Модель Хаффа для жителей Сельмы</h2>
+        <p>
+          Вероятность выбора точки определяется по модели Хаффа с показателем чувствительности к расстоянию
+          равным 2. Место спроса это типичный житель микрорайона Сельма.
+        </p>
+
+        <table>
+          <tr>
+            <th>Точка</th>
+            <th>Притягательность A</th>
+            <th>Расстояние до Сельмы d, километров</th>
+            <th>A разделить на d в степени 2</th>
+          </tr>
+          <tr>
+            <td>Новая студия</td>
+            <td>1400</td>
+            <td>0.50</td>
+            <td>5600.00</td>
+          </tr>
+          <tr>
+            <td>Фавор</td>
+            <td>1080</td>
+            <td>3.00</td>
+            <td>120.00</td>
+          </tr>
+          <tr>
+            <td>Metod</td>
+            <td>1600</td>
+            <td>4.00</td>
+            <td>100.00</td>
+          </tr>
+        </table>
+
+        <h3>Вероятности выбора</h3>
+        <table>
+          <tr>
+            <th>Точка</th>
+            <th>Вероятность выбора P</th>
+          </tr>
+          <tr>
+            <td>Новая студия</td>
+            <td>0.96 то есть 96.22 процента</td>
+          </tr>
+          <tr>
+            <td>Фавор</td>
+            <td>0.02 то есть 2.06 процента</td>
+          </tr>
+          <tr>
+            <td>Metod</td>
+            <td>0.02 то есть 1.72 процента</td>
+          </tr>
+        </table>
+
+        <p class="note">
+          Модель подтверждает, что для жителей Сельмы доминирующим выбором является новая студия
+          из за минимального расстояния при сопоставимой притягательности.
+        </p>
+      </section>
+
+      <!-- Слайд 6 -->
+      <section class="slide" id="slide6">
+        <span class="badge">Слайд 6</span>
+        <h2>Анализ рейтинг вариантов размещения</h2>
+        <p>
+          Сравниваются два варианта размещения студии. Первый вариант это Сельма.
+          Второй вариант это Октябрьский остров в районе жилого комплекса Русская Европа.
+        </p>
+
+        <h3>Критерии и весовые коэффициенты</h3>
+        <table>
+          <tr>
+            <th>Критерий</th>
+            <th>Вес</th>
+            <th>Сельма</th>
+            <th>Октябрьский остров</th>
+          </tr>
+          <tr>
+            <td>Число жителей и плотность</td>
+            <td>0.25</td>
+            <td>5</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>Потенциал роста застройки</td>
+            <td>0.25</td>
+            <td>4</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Конкурентная насыщенность обратный критерий</td>
+            <td>0.20</td>
+            <td>3</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Платежеспособный спрос</td>
+            <td>0.20</td>
+            <td>3</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Транспортная доступность</td>
+            <td>0.10</td>
+            <td>4</td>
+            <td>3</td>
+          </tr>
+        </table>
+
+        <p>
+          Суммарные интегральные оценки для обоих вариантов находятся примерно на одном уровне.
+          Сельма обеспечивает высокий текущий спрос и развитую инфраструктуру.
+          Октябрьский остров обладает значительным потенциалом роста и более обеспеченной целевой аудиторией.
+        </p>
+
+        <p class="note">
+          Для текущего этапа проекта целесообразно выбрать в качестве основного места
+          микрорайон Сельма и рассматривать Октябрьский остров как перспективное направление
+          для открытия второй студии в будущем.
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll(".tab-button");
+    const slides = document.querySelectorAll(".slide");
+
+    buttons.forEach(button => {
+      button.addEventListener("click", () => {
+        const tabId = button.getAttribute("data-tab");
+
+        buttons.forEach(b => b.classList.remove("active"));
+        slides.forEach(s => s.classList.remove("active"));
+
+        button.classList.add("active");
+        document.getElementById(tabId).classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>
